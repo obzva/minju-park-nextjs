@@ -125,6 +125,6 @@ const pubs = [
     authors: ["Hyun Jeong Kim", "So Yeon Park", "Minju Park", "Kyogu Lee"],
     conf: "RecSys 2020 Extended Abstracts (Late-breaking work)",
     pdfURL:
-      "https://minju-park-website.s3.ca-west-1.amazonaws.com/docs/do_channels_matter_illuminating_interpersonal_influence_on_music_recommendations.pdf",
+      "https://dl.acm.org/doi/abs/10.1145/3383313.3418489",
   },
 ];
