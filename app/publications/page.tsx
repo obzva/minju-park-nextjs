@@ -46,6 +46,16 @@ export default function Publications() {
 
 const pubs = [
   {
+    title: "Characterizing Students' LLM Usage Behaviors and Their Association with Learning in Critical Thinking Tasks",
+    authors: [
+      "Minju Park",
+      "Ivan Orozco Vasquez",
+      "Cristina Conati",
+    ],
+    conf: "EDM 2026",
+    pdfURL: "https://arxiv.org/pdf/2605.04534",
+  },
+  {
     title: "AI Twin: Enhancing ESL Speaking Practice through AI Self-Clones of a Better Me",
     authors: [
       "Minju Park",
