@@ -13,7 +13,7 @@ export default function About() {
       <div className="flex flex-col items-start mt-8 gap-8 sm:flex-row relative">
         <div className="text-lg font-light">
           <p>
-            I am a PhD-track student in Computer Science at the University of
+            I am a 2nd-year PhD student in Computer Science at the University of
             British Columbia (UBC), advised by Profs.{" "}
             <a
               href="https://dwyoon.com/"
