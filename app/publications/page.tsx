@@ -91,7 +91,7 @@ const pubs = [
   },
   {
     title:
-      "Empowering personalized learning through a conversation-based tutoring system with student modeling",
+      "Empowering Personalized Learning through a Conversation-based Tutoring System with Student Modeling",
     authors: [
       "Minju Park",
       "Sojung Kim",
@@ -104,7 +104,7 @@ const pubs = [
   },
   {
     title:
-      "Show me the instruments: Musical instrument retrieval from mixture audio",
+      "Show Me the Instruments: Musical Instrument Retrieval from Mixture Audio",
     authors: [
       "Kyungsu Kim*",
       "Minju Park*",
@@ -119,14 +119,14 @@ const pubs = [
   },
   {
     title:
-      "Exploiting negative preference in content-based music recommendation with contrastive learning",
+      "Exploiting Negative Preference in Content-based Music Recommendation with Contrastive Learning",
     authors: ["Minju Park", "Kyogu Lee"],
     conf: "RecSys 2022",
     pdfURL: "https://arxiv.org/pdf/2207.13909",
   },
   {
     title:
-      "Improving audio-language learning with mixgen and multi-level test-time augmentation",
+      "Exploring Train and Test-Time Augmentations for Audio-Language Learning",
     authors: [
       "Eungbeom Kim",
       "Jinhee Kim",
@@ -142,7 +142,7 @@ const pubs = [
   },
   {
     title:
-      "Do channels matter? Illuminating interpersonal influence on music recommendations",
+      "Do Channels Matter? Illuminating Interpersonal Influence on Music Recommendations",
     authors: ["Hyun Jeong Kim", "So Yeon Park", "Minju Park", "Kyogu Lee"],
     conf: "RecSys 2020 Extended Abstracts (Late-breaking work)",
     pdfURL:
