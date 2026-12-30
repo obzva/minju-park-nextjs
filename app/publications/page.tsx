@@ -46,6 +46,17 @@ export default function Publications() {
 
 const pubs = [
   {
+    title: "Leveraging Dialogues for Contribution Attribution in Human–AI Co-Writing",
+    authors: [
+      "Minju Park",
+      "Cristina Conati",
+      "Dongwook Yoon",
+      "Vered Shwartz"
+    ],
+    conf: "IUI 2027",
+    pdfURL: "https://arxiv.org/pdf/2612.36315",
+  },
+  {
     title: "Characterizing Students' LLM Usage Behaviors and Their Association with Learning in Critical Thinking Tasks",
     authors: [
       "Minju Park",
