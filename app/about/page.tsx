@@ -33,15 +33,14 @@ export default function About() {
               Cristina Conati
             </a>
             . My research interests lie in{" "}
-            <b>Human-Computer Interaction (HCI)</b>, particularly within the
-            domain of <b>education</b>. Recently, I have been focusing on
-            designing <b>AI-powered systems</b> that empower{" "}
-            <b>learner agency</b>.
+            <b>Human-Computer Interaction (HCI)</b>,
+            particularly in how we can design AI systems that preserve and enhance <b>human agency</b>.
+            I explore how people can remain actively engaged while leveraging AI in contexts such as education and human–AI co-creation.
           </p>
           <p className="mt-8">
             Prior to joining UBC, I worked as an AI researcher at{" "}
             <a
-              href="https://socra.ai/"
+              href="https://corp.socra.ai/"
               target="_blank"
               className={styles["external-link"]}
               rel="noreferrer"
@@ -50,7 +49,7 @@ export default function About() {
             </a>
             . I completed my M.S. in Intelligence and Information as a member of{" "}
             <a
-              href="https://marg.snu.ac.kr/"
+              href="https://snu-marg.notion.site/"
               target="_blank"
               className={styles["external-link"]}
               rel="noreferrer"
